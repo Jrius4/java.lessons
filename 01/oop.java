@@ -21,7 +21,6 @@ class BankAccount {
         return balance; // returning the current balance
     }
 
-
     // main method to test the BankAccount class
     public static void main(String[] args) {
         BankAccount account = new BankAccount(); // initializing creating a new BankAccount object
